@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<form action="example.com" method="get">
+    <label for="username">username :</label>
+        <input class="username" type="text" id="username" placeholder="Enter your name" name="username" required> <br>
+    <label for="password"> password : </label>
+        <input type="password" id="password" placeholder="Enter your password" name="password" required>
+      <input class="button" type="submit" name="submit" value="Login"> <br> <br>
+        <label for="MN" >Mobile number :</label>
+        <input type="text" name="MN" id="MN" placeholder="Enter your mobile number" required maxlength="11"> <br> <br>
+        <label for="CNIC">Enter your CNIC number</label>
+        <input type="text" name="CNIC" id="CNIC" placeholder="Enter your CNIC number" maxlength="13">
+        <p> select your gender </p> 
+        <input type="radio" name="gender" id="male" value="m"> 
+        <label for="male">male</label>
+        <input type="radio" name="gender" id="female" value="f"> 
+        <label for="female">female</label>
+   <p>select your hobbies </p> 
+    <input type="checkbox" name="hobbies" id="cri" value="cri">
+    <label for="cri">Cricket</label>
+    <input type="checkbox" name="hobbies" id="br" value="book read">
+    <label for="br">Book reading</label>
+    <input type="checkbox" name="hobbies" id="fb" value="foot ball">
+    <label for="fb">Foot ball</label>
+    <p>select your country</p>
+    <select name="country">
+        <option value="pak">Pakistan</option>
+        <option value="ban">Bangladesh</option>
+        <option value="sri">Srilanka</option>
+        <option value="UAE">UAE</option>
+    </select> <br> <br>
+<label for="DOB">Date of birth</label>
+<input type="date" id="DOB" name="date"> <br> <br>
+<label for="email">Enter your email</label>
+<input type="email" id="email" name="email" required> <br> <br>
+<label for="url">Enter your URL</label>
+<input type="url" id="url" name="url">
+</form>  
+</body>
+</html>

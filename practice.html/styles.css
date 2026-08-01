@@ -1,0 +1,14 @@
+body{
+   background-color: aqua;
+   color: rgb(208, 10, 10);
+}
+.button:hover{
+    background-color: blueviolet;
+    border-radius: 10px;
+}
+.username{
+    background-color: rgb(255, 0, 140);
+}
+input{
+    background-color: rgb(255, 0, 140);
+} 

@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>YOUR NAME – Full‑Stack Developer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta
+    name="description"
+    content="Full‑stack developer portfolio – modern web apps, APIs, dashboards."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">
+        <div class="logo-mark">&lt;/&gt;</div>
+        <!-- Yahan apna naam likho -->
+        <span>YOUR NAME</span>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#contact" class="btn btn-primary">Hire me</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <div class="badge">
+            <span class="badge-dot"></span>
+            FULL‑STACK DEVELOPER
+          </div>
+
+          <!-- HERO HEADING + TYPEWRITER ROLE -->
+          <h1 class="hero-title">
+            Hi, I'm <span>YOUR NAME</span>.
+          </h1>
+
+          <!-- Ye line typewriter se change hogi: Full Stack / Front End -->
+          <p class="hero-role">
+            <span id="typed-role" class="typewriter"></span>
+          </p>
+
+          <p class="hero-subtitle">
+            Full‑stack developer focused on building fast, scalable, and
+            maintainable web apps. I enjoy working across the stack – from
+            pixel‑perfect UIs to robust APIs and databases.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View projects</a>
+            <!-- Yahan apna CV link de sakte ho -->
+            <a href="#" class="btn btn-ghost">Download CV</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <strong>3+ years</strong>
+              Experience
+            </div>
+            <div class="hero-meta-item">
+              <strong>MERN / Node.js</strong>
+              Primary stack
+            </div>
+            <div class="hero-meta-item">
+              <strong>Remote friendly</strong>
+              Open for work
+            </div>
+          </div>
+        </div>
+
+        <!-- HERO RIGHT SIDE – PROFILE PICTURE -->
+        <div class="hero-visual reveal delay-2">
+          <div class="hero-orbit">
+            <div class="hero-orbit-inner">
+              <!-- Yahan apni picture ka path do (e.g. images/profile.jpg) -->
+              <img src="./gemini-3-pro-image-preview-2k_b_jaisa_picture_mein_p (1).png" alt="YOUR NAME" class="hero-photo" />
+            </div>
+
+            <!-- Tech stack pills -->
+            <div class="hero-stack-badges">
+              <div class="stack-pill">React • Next.js</div>
+              <div class="stack-pill">Node.js • Express</div>
+              <div class="stack-pill">MongoDB • PostgreSQL</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Skills</span>
+          <h2 class="section-title">Tools I work with</h2>
+          <p class="section-description">
+            From frontend interactions to backend architecture, these are the
+            technologies I use most frequently.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="card reveal delay-1">
+            <h3 class="card-title">Frontend</h3>
+            <div class="chip-row">
+              <span class="chip">JavaScript (ES6+)</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">React</span>
+              <span class="chip">Next.js</span>
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">Tailwind CSS</span>
+            </div>
+          </div>
+
+          <div class="card reveal delay-2">
+            <h3 class="card-title">Backend & Databases</h3>
+            <div class="chip-row">
+              <span class="chip">Node.js</span>
+              <span class="chip">Express</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">MongoDB</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">Mongoose</span>
+              <span class="chip">Prisma</span>
+            </div>
+          </div>
+
+          <div class="card reveal delay-3">
+            <h3 class="card-title">DevOps & Other</h3>
+            <div class="chip-row">
+              <span class="chip">Git & GitHub</span>
+              <span class="chip">Docker</span>
+              <span class="chip">CI/CD</span>
+              <span class="chip">Vercel</span>
+              <span class="chip">Netlify</span>
+              <span class="chip">Testing (Jest)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Projects</span>
+          <h2 class="section-title">Selected work</h2>
+          <p class="section-description">
+            Click any project to open it in a new tab. Hover to see the subtle card animation.
+          </p>
+        </div>
+
+        <!-- Ye grid me tum apne projects add kar sakte ho -->
+        <div class="projects-grid">
+          <!-- PROJECT 1 -->
+          <a
+            href="https://your-project-1-link.com"
+            class="project-card-large reveal delay-1"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-image-wrap">
+              <!-- Screenshot image -->
+              <img src="images/project1.png" alt="Project 1 screenshot" />
+            </div>
+            <div class="project-body">
+              <!-- Upar wali example jaisy: Founder - JobPlus -->
+              <h3 class="project-role">Founder - JobPlus</h3>
+              <p class="project-name">JobPlus</p>
+              <p class="project-description">
+                JobPlus is a job posting and application platform connecting schools,
+                students, and tech professionals. Built with React, Redux, and Node.js.
+              </p>
+              <div class="project-tags">
+                <span>React</span>
+                <span>Redux</span>
+                <span>Node.js</span>
+                <span>TypeScript</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- PROJECT 2 -->
+          <a
+            href="https://your-project-2-link.com"
+            class="project-card-large reveal delay-2"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-image-wrap">
+              <img src="images/project2.png" alt="Project 2 screenshot" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-role">Full Stack Developer</h3>
+              <p class="project-name">TaskFlow Kanban Board</p>
+              <p class="project-description">
+                Collaborative task management app with drag‑and‑drop boards, real‑time
+                updates, and JWT‑based authentication.
+              </p>
+              <div class="project-tags">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>MongoDB</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- PROJECT 3 -->
+          <a
+            href="https://your-project-3-link.com"
+            class="project-card-large reveal delay-3"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="project-image-wrap">
+              <img src="images/project3.png" alt="Project 3 screenshot" />
+            </div>
+            <div class="project-body">
+              <h3 class="project-role">Developer</h3>
+              <p class="project-name">DevNotes – Markdown Wiki</p>
+              <p class="project-description">
+                Personal knowledge base with markdown editor, full‑text search,
+                and tags. Optimized for fast search and clean UX.
+              </p>
+              <div class="project-tags">
+                <span>Next.js</span>
+                <span>PostgreSQL</span>
+                <span>Prisma</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Experience</span>
+          <h2 class="section-title">Where I've worked</h2>
+          <p class="section-description">
+            Professional experience and freelance projects I've been part of.
+          </p>
+        </div>
+
+        <div class="timeline reveal delay-1">
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-header">
+              <div>
+                <div class="timeline-role">Full‑Stack Developer</div>
+                <div class="timeline-company">Acme Software</div>
+              </div>
+              <div class="timeline-meta">2022 – Present · Remote</div>
+            </div>
+            <div class="timeline-body">
+              <ul>
+                <li>
+                  Built internal dashboards and tools that reduced manual
+                  reporting time by 60%.
+                </li>
+                <li>
+                  Designed REST APIs and integrated third‑party services
+                  (payments, auth, analytics).
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-header">
+              <div>
+                <div class="timeline-role">Freelance Developer</div>
+                <div class="timeline-company">Multiple clients</div>
+              </div>
+              <div class="timeline-meta">2020 – 2022</div>
+            </div>
+            <div class="timeline-body">
+              <ul>
+                <li>
+                  Delivered custom websites and small SaaS tools for startups
+                  and agencies.
+                </li>
+                <li>
+                  Helped non‑technical founders go from idea to deployed MVP.
+                </li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">About</span>
+          <h2 class="section-title">A bit about me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal delay-1">
+            <p>
+              I'm a full‑stack developer who enjoys building products that are
+              both technically solid and pleasant to use. I care about clean
+              architecture, readable code, and small details in the UI.
+            </p>
+            <p>
+              My main focus these days is building dashboards, internal tools,
+              and APIs – usually with React/Next.js on the frontend and
+              Node.js on the backend.
+            </p>
+            <p>
+              When I'm not coding, I read about developer experience, testing,
+              and performance‑oriented design patterns.
+            </p>
+
+            <div class="about-facts">
+              <div>
+                <div class="about-fact-label">Experience</div>
+                <div class="about-fact-value">3+ years</div>
+              </div>
+              <div>
+                <div class="about-fact-label">Location</div>
+                <div class="about-fact-value">Your City, Country</div>
+              </div>
+              <div>
+                <div class="about-fact-label">Preferred work</div>
+                <div class="about-fact-value">Remote / Hybrid</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal delay-2">
+            <div class="code-block">
+              <div class="code-block-header">
+                <div class="code-dots">
+                  <span class="code-dot red"></span>
+                  <span class="code-dot yellow"></span>
+                  <span class="code-dot green"></span>
+                </div>
+                <span>profile.ts</span>
+              </div>
+<pre>type Stack = "frontend" | "backend" | "devops"
+
+interface Skill {
+  name: string
+  level: "learning" | "comfortable" | "expert"
+  stack: Stack
+}
+
+export const interests = [
+  "DX & tooling",
+  "API design",
+  "Performance",
+  "Clean architecture"
+]
+
+export const favoriteStack: Skill[] = [
+  { name: "React / Next.js", level: "expert", stack: "frontend" },
+  { name: "Node.js / Express", level: "expert", stack: "backend" },
+  { name: "PostgreSQL", level: "comfortable", stack: "backend" }
+]</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Contact</span>
+          <h2 class="section-title">Let's build something</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-text reveal delay-1">
+            <p class="contact-highlight">
+              I'm open to freelance projects, long‑term contracts, and
+              interesting collaborations.
+            </p>
+            <p>
+              Tell me a bit about your idea, timeline, and budget – I'll get
+              back to you as soon as possible.
+            </p>
+
+            <div>
+              <div class="contact-pills">
+                <span class="contact-pill">MVPs & prototypes</span>
+                <span class="contact-pill">Dashboards</span>
+                <span class="contact-pill">Internal tools</span>
+                <span class="contact-pill">REST APIs</span>
+              </div>
+            </div>
+
+            <div>
+              <h3 style="font-size: 0.85rem; margin-top: 1.1rem; color: var(--heading);">
+                Prefer email?
+              </h3>
+              <!-- Apna email yahan daalo -->
+              <p style="font-size: 0.85rem;">
+                Email: <a href="mailto:you@example.com">you@example.com</a>
+              </p>
+              <div class="contact-socials">
+                <!-- Apne profiles ke links yahan add karo -->
+                <a href="#" target="_blank" rel="noreferrer">GitHub</a>
+                <a href="#" target="_blank" rel="noreferrer">LinkedIn</a>
+                <a href="#" target="_blank" rel="noreferrer">Twitter</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="card reveal delay-2">
+            <form class="contact-form" onsubmit="event.preventDefault()">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="Your name" />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="you@example.com" />
+              </div>
+              <div class="field">
+                <label for="message">Project details</label>
+                <textarea
+                  id="message"
+                  placeholder="Tell me about your project, goals, and timeline..."
+                ></textarea>
+              </div>
+              <button class="btn btn-primary" type="submit">
+                Send message
+              </button>
+              <p class="form-note">
+                This form is just a demo – wire it up to your backend or a
+                service like Formspree / EmailJS.
+              </p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> YOUR NAME. All rights reserved.</div>
+      <div>Built with HTML, CSS, and a bit of JavaScript.</div>
+    </div>
+  </footer>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- ap ny jo porfolio banai ha us ma mujhy do sy teen changes karany hain phyla cursor par jo jo dot or circle  arha hai us ko hata do or scroll down jo likha hua hai us ko bhi hata do or ma na jo apni picture lagai hai us ma css 3 ka logo mery moo par a raha ahi us ko bhi side ma karo or dosri wali picture ma const side par ghus raha hai us ko bhi name ki key ky bilkul upper karo or Skills & Technologies waly section ma jo apny figma ka logo lagaya hai usko remove kar do q ki mujhy figma nahi ati or akhri change ye hai ky apny jo projects wala section banaya ahi wo sahi ahi bs us ma ye changes kar do ky ma ny 6 projects banae hain or wo ye hain ( E-commerce furniture website , digital clock ,  Digital Marketing Agency / Business Landing Page (services: SEO, PPC, Social Media, Content, etc , budgeting app , quote app , calculator ) hain bas ye changes kar do -->
